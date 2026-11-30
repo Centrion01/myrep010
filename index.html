@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Лента · Кянан Мерданов</title>
+    <title>FEF Tarih</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap');
 
@@ -1197,18 +1197,13 @@
 
     <!-- ============ HERO / ПРИВЕТСТВИЕ ============ -->
     <section class="hero">
-        <div class="hero-avatar" id="heroAvatar">КМ</div>
-        <div class="hero-greeting">Добро пожаловать</div>
-        <h1 class="hero-name">Кянан Мерданов</h1>
+        <div class="hero-avatar" id="heroAvatar">FEF</div>
+        <div class="hero-greeting">Welcome</div>
+        <h1 class="hero-name">FEF Genel Tarih Bölümü</h1>
         <p class="hero-tagline">
-            Здесь я делюсь мыслями, заметками, изображениями и документами.<br>
-            Лента обновляется вручную — никаких лишних кнопок.
+           1, 2, 3, 4 sınıflar<br>
+           Fen Edebiyyat Fakültesi Tarih Bölümü oğrenciler için oluşturulmuş bir site
         </p>
-        <div class="hero-meta">
-            <span class="role-badge">Admin</span>
-            <span>·</span>
-            <span id="heroDate"></span>
-        </div>
     </section>
 
     <!-- ============ АНИМИРОВАННОЕ ПРИВЕТСТВИЕ ============ -->
@@ -1222,7 +1217,7 @@
                     <span id="welcomeTyped"></span><span class="type-cursor" id="typeCursor"></span>
                 </div>
                 <div class="welcome-sub">
-                    <span class="live-dot">Онлайн</span>
+                    <span class="live-dot">ADMIN</span>
                     <span class="dot-sep"></span>
                     <span id="welcomeTime"></span>
                 </div>
@@ -1233,7 +1228,7 @@
     <!-- ============ ОСНОВНОЙ КОНТЕНТ ============ -->
     <div class="app" id="feedAnchor">
         <header class="app-header">
-            <h2>Лента</h2>
+            <h2>Haber</h2>
             <div class="header-right">
                 <div class="post-count-badge" id="postCount">0 постов</div>
                 <button class="menu-btn" id="menuBtn" aria-label="Меню">
@@ -1249,40 +1244,40 @@
             <div class="menu-dropdown" id="menuDropdown">
                 <button class="menu-item" data-action="search">
                     <span class="mi-icon">🔍</span>
-                    <span class="mi-text">Поиск по постам</span>
+                    <span class="mi-text">Aramak</span>
                     <span class="mi-hint">/</span>
                 </button>
                 <button class="menu-item" data-action="theme">
                     <span class="mi-icon" id="themeIcon">🌙</span>
-                    <span class="mi-text" id="themeText">Тёмная тема</span>
+                    <span class="mi-text" id="themeText">Black</span>
                 </button>
                 <button class="menu-item" data-action="stats">
                     <span class="mi-icon">📊</span>
-                    <span class="mi-text">Статистика</span>
+                    <span class="mi-text">Statistik</span>
                 </button>
                 <button class="menu-item" data-action="random">
                     <span class="mi-icon">🎲</span>
-                    <span class="mi-text">Случайный пост</span>
+                    <span class="mi-text">Karıştırmak</span>
                 </button>
                 <div class="menu-divider"></div>
                 <button class="menu-item" data-action="moderation">
                     <span class="mi-icon">🛡️</span>
-                    <span class="mi-text">Модерация</span>
+                    <span class="mi-text">Administration</span>
                 </button>
                 <div class="menu-divider"></div>
                 <button class="menu-item" data-action="about">
                     <span class="mi-icon">ℹ️</span>
-                    <span class="mi-text">О блоге</span>
+                    <span class="mi-text">Site</span>
                 </button>
                 <button class="menu-item" data-action="top">
                     <span class="mi-icon">⬆️</span>
-                    <span class="mi-text">Наверх</span>
+                    <span class="mi-text">Yukarı</span>
                 </button>
             </div>
 
             <!-- Поиск -->
             <div class="search-panel" id="searchPanel">
-                <input type="text" class="search-input" id="searchInput" placeholder="Введите запрос..." autocomplete="off">
+                <input type="text" class="search-input" id="searchInput" placeholder="Yazınız..." autocomplete="off">
                 <div class="search-results" id="searchResults"></div>
             </div>
         </header>
@@ -1317,7 +1312,7 @@
             //  ДАННЫЕ АВТОРА
             // ============================================================
             const AUTHOR = {
-                name: "Кянан Мерданов",
+                name: "Kenan Novruzi",
                 role: "Admin"
             };
 
@@ -1325,12 +1320,12 @@
             //  КОМАНДА / МОДЕРАЦИЯ
             // ============================================================
             const TEAM = [
-                { name: "Кянан Мерданов", rank: "owner", prefix: "Owner", note: "Основатель блога" },
-                { name: "Алексей Воронов", rank: "admin", prefix: "Admin", note: "Главный администратор" },
-                { name: "Мария Соколова", rank: "admin", prefix: "Admin", note: "Администратор контента" },
-                { name: "Дмитрий Ковалёв", rank: "moderator", prefix: "Moderator", note: "Модератор ленты" },
-                { name: "Елена Панова", rank: "moderator", prefix: "Moderator", note: "Модератор комментариев" },
-                { name: "Игорь Лебедев", rank: "helper", prefix: "Helper", note: "Помощник сообщества" }
+                { name: "Kenan Novruzi", rank: "admin", prefix: "Admin", note: "Kurucu" },
+                { name: "Kenan Ziya Taş", rank: "helper", prefix: "Hoca", note: "Bölüm Başkanı" },
+                { name: "Sebahattin Şimşir", rank: "helper", prefix: "Hoca", note: "Hoca" },
+                { name: "Yücel O.", rank: "helper", prefix: "Hoca", note: "..." }
+                { name: "Ahmet", rank: "moderator", prefix: "Moderator", note: "Yardımcı" },
+                { name: "Ömer", rank: "moderator", prefix: "Moderator", note: "Yardımcı" },
             ];
 
             // ============================================================
@@ -1469,8 +1464,8 @@
                 const isDark = document.body.classList.toggle('dark');
                 localStorage.setItem('blog_theme', isDark ? 'dark' : 'light');
                 themeIcon.textContent = isDark ? '☀️' : '🌙';
-                themeText.textContent = isDark ? 'Светлая тема' : 'Тёмная тема';
-                showToast(isDark ? 'Тёмная тема включена' : 'Светлая тема включена');
+                themeText.textContent = isDark ? 'Açık tema' : 'Koyu tema';
+                showToast(isDark ? 'Koyu tema açık' : 'Açık tema açık');
             }
 
             // ---------- Анимированное приветствие ----------
@@ -1479,13 +1474,13 @@
                 let greeting;
 
                 if (hour >= 5 && hour < 12) {
-                    greeting = 'Доброе утро! Надеюсь, вы хорошо спали.';
+                    greeting = 'Günaydın! Umarım iyi uyumuşsunuzdur.';
                 } else if (hour >= 12 && hour < 18) {
-                    greeting = 'Добрый день! Рад, что вы заглянули.';
+                    greeting = 'İyi günler! Bizi ziyaret ettiğiniz için memnunum.';
                 } else if (hour >= 18 && hour < 23) {
-                    greeting = 'Добрый вечер! Устраивайтесь поудобнее.';
+                    greeting = 'İyi akşamlar! Rahatınıza bakın.';
                 } else {
-                    greeting = 'Доброй ночи! Не забывайте отдыхать.';
+                    greeting = 'İyi geceler! Dinlenmeyi unutmayın.';
                 }
 
                 let i = 0;
@@ -1635,10 +1630,10 @@
                 modalTitle.textContent = '📊 Статистика';
                 modalBody.innerHTML =
                     '<div class="stats-grid">' +
-                        '<div class="stat-card"><div class="stat-value">' + total + '</div><div class="stat-label">Всего постов</div></div>' +
-                        '<div class="stat-card"><div class="stat-value">' + wordCount + '</div><div class="stat-label">Слов</div></div>' +
-                        '<div class="stat-card"><div class="stat-value">' + withImages + '</div><div class="stat-label">С картинкой</div></div>' +
-                        '<div class="stat-card"><div class="stat-value">' + withFiles + '</div><div class="stat-label">С файлом</div></div>' +
+                        '<div class="stat-card"><div class="stat-value">' + total + '</div><div class="stat-label">Haberler</div></div>' +
+                        '<div class="stat-card"><div class="stat-value">' + wordCount + '</div><div class="stat-label">Kelimeler</div></div>' +
+                        '<div class="stat-card"><div class="stat-value">' + withImages + '</div><div class="stat-label">Resim</div></div>' +
+                        '<div class="stat-card"><div class="stat-value">' + withFiles + '</div><div class="stat-label">Pdf</div></div>' +
                     '</div>' +
                     '<div class="about-content">' +
                         '<p><strong>Первый пост:</strong> ' + firstDate + '</p>' +
@@ -1650,7 +1645,7 @@
 
             // ---------- Модерация ----------
             function openModeration() {
-                modalTitle.textContent = '🛡️ Модерация';
+                modalTitle.textContent = '🛡️ Moderation ';
 
                 let html = '<div class="mod-list">';
 
